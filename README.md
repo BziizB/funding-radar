@@ -1,5 +1,7 @@
 # funding-radar
 
+[![CI](https://github.com/BziizB/funding-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/BziizB/funding-radar/actions/workflows/ci.yml)
+
 A small Python CLI that takes a snapshot of current funding rates for OKX USDT
 perpetual swaps. Requires Python 3.11 or newer. No API keys or accounts are needed.
 
